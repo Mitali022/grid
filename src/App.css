@@ -1,0 +1,65 @@
+.assignment-container {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: white;
+  min-height: 100vh;
+}
+
+/* Heading */
+.assignment-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: large;
+  font-weight: bold;
+}
+
+/* Labels + Inputs */
+.assignment-container label {
+  font-weight: 600;
+  color: #444;
+  margin: 0 10px;
+}
+
+.assignment-container input[type="number"] {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.assignment-container input[type="number"]:focus {
+  border-color: #6c63ff;
+}
+
+/* Buttons */
+.assignment-container button {
+  margin: 0 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.assignment-container button:first-child {
+  background: #6c63ff;
+  color: white;
+}
+
+.assignment-container button:first-child:hover {
+  background: #574ee0;
+}
+
+.assignment-container button:last-child {
+  background: #ff4d4d;
+  color: white;
+}
+
+.assignment-container button:last-child:hover {
+  background: #cc0000;
+}
